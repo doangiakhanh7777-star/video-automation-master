@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+pyinstaller>=6.6
+reportlab>=4.0  # dựng PDF hướng dẫn (tools/make_guide.py)
+pypdfium2>=4.0  # xem trước PDF khi kiểm tra

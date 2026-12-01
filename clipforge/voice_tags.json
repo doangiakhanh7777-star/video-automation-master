@@ -1,0 +1,16 @@
+{
+  "Mở đầu": [["shouting", "GOOOO"], ["cheering", "ZÔooo, Yeahhhh"], ["amazed", "WAOOOO"], ["realization", "Ồoooo"],
+    ["exclaims", "thôi chết rồiiii"], ["surprised", "u là trờiiiii"], ["excited gasp", "ôi khônggg"],
+    ["screams", "áaaaaa"], ["yelling", "Êeeeee"]],
+  "Cười": [["chuckles", "hé hé, heheheee"], ["smile", "hí hí, hihihiii"], ["laughing", "hahaaa"], ["giggles", "hahaaa"],
+    ["loudly", "hahaaa"], ["awkward laugh", "hơ hơ, hê hê"]],
+  "Biểu cảm": [["crying", "hiccccc"], ["sobbing", "huhuhuuu"], ["sighs", "haizzz"], ["sneezes", "hắt xì"],
+    ["coughs", ""], ["clears throat", "e hèm"], ["hmm", "hừmmm"], ["smack lips", "chậc"], ["whispering", "suỵtttt"]],
+  "Cảm xúc & cách nói": [["excited", "Êeeee tao mới tìm được cái này hay lắm nèeee"],
+    ["amazed", "Ủaaaa sao tụi mày làm được hay quá vậy???"], ["speaking fast", ""], ["speaking slowly", ""],
+    ["sighs", "haizz buồn quá tụi mày ơii"], ["sniffles", "tao hết tiền rồiii"], ["groan", "Tao khổ quá đi mà"],
+    ["exhausted", "Tao đuối quá...muốn kiệt sức luôn..."], ["whispering", "ê tao nói nè"],
+    ["yelling", "ê tao nói nè"], ["stuttering", "c-cái gì cơ??? t-thật không đấy???"],
+    ["clears throat", "Ê tụi bay, tập trungggg"], ["questioning", "Uaraaaa? Nói thiệt luôn á hả?"],
+    ["scoff", "Hay quá ha"], ["baby voice", "Ai lớp viuuuu, iu lắm nhóoo"]]
+}

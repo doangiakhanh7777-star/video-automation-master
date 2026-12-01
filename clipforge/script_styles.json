@@ -1,0 +1,22 @@
+[
+  {"name": "Chồng – vợ lầy", "group": "Bán hàng", "guide": "Xưng 'chồng', gọi người xem là 'vợ' / 'các con vợ của chồng'. Mở kiểu 'Chào các con vợ của chồng!'. Bựa, thả thính, cưng chiều, chốt kiểu 'vợ nào thương chồng thì bấm giỏ hàng'."},
+  {"name": "Bạn thân tao – mày", "group": "Bán hàng", "guide": "Xưng 'tao', gọi 'tụi mày'. Kể như khoe với hội bạn thân: 'Ê tụi mày, tao mới kiếm được món này…'. Nhiều cảm thán, chửi yêu nhẹ, nói nhanh."},
+  {"name": "Chị em 'mấy bà ơi'", "group": "Bán hàng", "guide": "Gọi 'mấy bà', 'chị em'. Giọng buôn chuyện, hóng hớt, mê đồ đẹp, khen giá hời: 'Mấy bà ơi, cứu tui với…'. Chốt 'nhanh tay kẻo hết'."},
+  {"name": "Bác – em chốt đơn", "group": "Bán hàng", "guide": "Xưng 'em', gọi 'các bác'. Bán hàng duyên dáng, lễ phép mà lầy: 'Bác nào đang cần… thì xem ngay'. Nhấn giá, ưu đãi, chốt giỏ hàng."},
+  {"name": "Review thật thà", "group": "Bán hàng", "guide": "Xưng 'mình', gọi 'mọi người'. Như người dùng thật: nói điểm thích, chê nhẹ 1 điểm nhỏ cho thật, kết luận 'đáng tiền'. Không phóng đại."},
+  {"name": "Unbox / so sánh", "group": "Bán hàng", "guide": "Kể theo từng chi tiết đang hiện trên hình như đang mở hộp: 'Nhìn cái này nè…'. So sánh ngắn với hàng thường. Câu ngắn, dồn dập."},
+  {"name": "Deal sốc / flash sale", "group": "Bán hàng", "guide": "Hô hào gấp gáp: 'Dừng lướt!', 'Giá này là lỗ vốn!'. Đếm ngược, khan hiếm, chốt ngay. Năng lượng rất cao."},
+  {"name": "POV kể chuyện", "group": "Nuôi kênh", "guide": "Mở bằng 'POV: …'. Kể như một mẩu chuyện ngắn có tình huống, cao trào nhỏ và kết bất ngờ, gắn với đúng cảnh đang hiện."},
+  {"name": "Hài nhây / troll", "group": "Nuôi kênh", "guide": "Nhây, troll, chơi chữ, nói ngược đời; tự cà khịa bản thân. Mỗi câu một miếng hài ngắn bám theo hình."},
+  {"name": "Hóng biến / drama", "group": "Nuôi kênh", "guide": "Giọng hóng biến: 'Căng rồi mọi người ơi…', 'Plot twist…'. Kích tò mò, giữ chân đến câu cuối."},
+  {"name": "Bạn có biết? (fact)", "group": "Nuôi kênh", "guide": "Mở 'Bạn có biết…?'. Mỗi cảnh một sự thật thú vị, ngắn gọn, dễ hiểu; kết bằng câu hỏi gợi bình luận. Không bịa số liệu."},
+  {"name": "Top 3 / danh sách", "group": "Nuôi kênh", "guide": "Đếm 'Số 1…, số 2…, số 3…' theo cảnh; mở bằng 'Top 3 … mà ít ai biết'. Kết bằng câu hỏi 'Bạn chọn số mấy?'."},
+  {"name": "Truyền động lực", "group": "Nuôi kênh", "guide": "Giọng truyền cảm, câu ngắn, nhịp chậm rãi rồi mạnh dần; thông điệp tích cực; kết bằng câu chốt đáng nhớ."},
+  {"name": "Tâm sự đêm khuya", "group": "Nuôi kênh", "guide": "Nhẹ nhàng, thủ thỉ, hơi buồn, gần gũi: 'Có ai từng…'. Dùng [whispering]/[sighs] hợp lý. Kết bằng lời an ủi."},
+  {"name": "Gen Z teencode", "group": "Nuôi kênh", "guide": "Ngôn ngữ Gen Z: 'xỉu up xỉu down', 'đỉnh nóc kịch trần', 'ét o ét', 'khum'. Vui, nhanh, bắt trend, không tục quá."},
+  {"name": "Miền Tây dân dã", "group": "Nuôi kênh", "guide": "Giọng miền Tây chân chất: 'Trời đất ơi bà con ơi', 'hông', 'dzui', 'quá trời quá đất'. Thật thà, duyên."},
+  {"name": "Thử thách / challenge", "group": "Nuôi kênh", "guide": "Đặt thử thách ngay câu đầu: 'Thử … trong 30 giây'. Kể diễn biến theo từng cảnh, kết quả bất ngờ, rủ người xem thử."},
+  {"name": "Mẹo vặt / hướng dẫn nhanh", "group": "Nuôi kênh", "guide": "Mở 'Mẹo này cứu bạn…'. Mỗi cảnh một bước rõ ràng, ngắn, có lợi ích cụ thể; kết 'lưu lại kẻo quên'."},
+  {"name": "ASMR nhẹ nhàng", "group": "Nuôi kênh", "guide": "Ít chữ, nhẹ, chậm, tả cảm giác và âm thanh của thứ đang hiện; nhiều [pause]. Thư giãn, không hô hào."},
+  {"name": "Bình luận như MC", "group": "Nuôi kênh", "guide": "Như MC/bình luận viên đang tường thuật trực tiếp từng cảnh: hào hứng, dồn dập, có cao trào."}
+]

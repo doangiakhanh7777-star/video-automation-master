@@ -1,0 +1,426 @@
+{
+ "01_tong_quan": [
+  [
+   "Danh mục sản phẩm",
+   "Mỗi danh mục có danh sách video và thư mục xuất riêng, chống nhầm lẫn."
+  ],
+  [
+   "Thanh điều hướng",
+   "Đi qua 4 bước theo thứ tự 1 → 4. Mục API & Cài đặt nằm riêng ở dưới."
+  ],
+  [
+   "Tên trang hiện tại",
+   "Kèm một dòng giải thích ngắn bên dưới."
+  ],
+  [
+   "Nội dung của bước",
+   "Các ô nhập nền tím nhạt; bấm vào ô thì viền sáng lên."
+  ],
+  [
+   "Bắt đầu xuất video",
+   "Bấm sau khi đã chuẩn bị xong. App tự kiểm tra còn thiếu gì."
+  ],
+  [
+   "Thanh tiến trình",
+   "Hiện % hoàn thành và bước đang chạy ngay bên dưới."
+  ],
+  [
+   "Nhật ký",
+   "Bật/tắt bảng ghi chi tiết. Tự mở khi có lỗi."
+  ],
+  [
+   "Thư mục xuất",
+   "Mở thư mục chứa video đã xuất."
+  ],
+  [
+   "Trạng thái GPU",
+   "Cho biết máy có dùng được GPU NVIDIA (nhanh hơn) hay sẽ dùng CPU."
+  ]
+ ],
+ "16_danh_muc": [
+  [
+   "Chọn danh mục",
+   "Đổi danh mục thì danh sách video ở Bước 1 đổi theo."
+  ],
+  [
+   "Thêm danh mục",
+   "Đặt tên theo sản phẩm, ví dụ “Bình giữ nhiệt Fanhouse”."
+  ],
+  [
+   "Đổi tên",
+   "Đổi tên danh mục đang chọn."
+  ],
+  [
+   "Xóa danh mục",
+   "Chỉ xóa danh sách trong app, không xóa file video."
+  ]
+ ],
+ "02_video_nguon": [
+  [
+   "Khu vực danh sách",
+   "Kéo & thả file video từ Explorer vào đây. Mỗi dòng là 1 video."
+  ],
+  [
+   "Thêm video",
+   "Mở hộp thoại chọn nhiều file cùng lúc."
+  ],
+  [
+   "Xóa mục chọn",
+   "Chọn dòng (giữ Ctrl để chọn nhiều) rồi bấm để bỏ khỏi danh sách."
+  ],
+  [
+   "Xóa hết",
+   "Làm trống danh sách."
+  ],
+  [
+   "Số video",
+   "Tổng số video đang có trong danh sách."
+  ]
+ ],
+ "03_cat_canh": [
+  [
+   "Tối thiểu (giây)",
+   "Cảnh ngắn hơn bị bỏ. Gợi ý 1.5–3 giây."
+  ],
+  [
+   "Tối đa (giây)",
+   "Cảnh dài hơn được chia đều. Gợi ý 4–8 giây."
+  ],
+  [
+   "Độ nhạy chuyển cảnh",
+   "Giảm (vd 20) nếu app bỏ sót điểm chuyển cảnh; tăng nếu cắt vụn."
+  ],
+  [
+   "Lọc cảnh đứng yên",
+   "Tăng để loại mạnh cảnh ít chuyển động; giảm nếu bị loại quá nhiều."
+  ]
+ ],
+ "04_am_thanh": [
+  [
+   "Âm thanh có sẵn",
+   "Dùng file .mp3 / .wav / .m4a (nhạc, giọng thu sẵn…)."
+  ],
+  [
+   "Tách tiếng từ video",
+   "Lấy âm thanh gốc của 1 video có tiếng."
+  ],
+  [
+   "Giọng AI tiếng Việt",
+   "ElevenLabs đọc kịch bản bạn nhập (cần API key)."
+  ],
+  [
+   "Chọn file",
+   "Bấm “Chọn file…” để chọn file âm thanh hoặc video có tiếng."
+  ]
+ ],
+ "05_kich_ban": [
+  [
+   "Thời lượng clip",
+   "Độ dài dự kiến. Video thực tế dài đúng bằng giọng đọc."
+  ],
+  [
+   "Chủ đề / sản phẩm",
+   "Lưu riêng theo danh mục đang chọn."
+  ],
+  [
+   "Thông tin chính",
+   "Điểm nổi bật, giá, khuyến mãi. AI chỉ dùng thông tin ở đây."
+  ],
+  [
+   "Kêu gọi cuối video",
+   "Câu cuối luôn đọc nguyên văn câu này (AI không chép đúng thì app thay)."
+  ],
+  [
+   "Phong cách",
+   "Tick nhiều kiểu → mỗi clip một kiểu (xoay vòng). Rê chuột để xem mô tả."
+  ],
+  [
+   "Phong cách tự thêm",
+   "Mỗi dòng “Tên: mô tả”, hiện ngay trong danh sách."
+  ],
+  [
+   "Kịch bản gốc",
+   "Không bắt buộc. AI lấy ý rồi viết lại theo từng cảnh."
+  ],
+  [
+   "Biểu cảm giọng Adam",
+   "AI gắn tag cảm xúc + từ đệm vào từng câu."
+  ],
+  [
+   "Chữ hook",
+   "Câu hook to trên đầu video 2–3 giây đầu."
+  ],
+  [
+   "Mở API & Cài đặt",
+   "Đi nhanh tới trang nhập key và chọn giọng."
+  ]
+ ],
+ "06_so_luong": [
+  [
+   "Số video (N)",
+   "Muốn xuất bao nhiêu video khác nhau từ cùng nguồn."
+  ],
+  [
+   "Dùng chung âm thanh",
+   "Âm thanh có sẵn: cả N video dùng 1 âm thanh, thứ tự cảnh khác nhau."
+  ],
+  [
+   "Giọng AI",
+   "Mỗi clip tự có lời riêng theo cảnh của nó, không cần chọn ở đây."
+  ]
+ ],
+ "07_do_phan_giai": [
+  [
+   "1080p",
+   "1080×1920 — chuẩn TikTok/Reels/Shorts, xuất nhanh nhất."
+  ],
+  [
+   "2K",
+   "1440×2560 — nét hơn, file lớn hơn."
+  ],
+  [
+   "4K",
+   "2160×3840 — nét nhất, lâu nhất; nên có GPU."
+  ]
+ ],
+ "08_phu_de": [
+  [
+   "Bật phụ đề",
+   "Giọng AI: lấy đúng chữ kịch bản. Âm thanh có sẵn: nhận dạng offline."
+  ],
+  [
+   "Kiểu TikTok",
+   "Chữ to đậm, viết hoa, tô vàng từng chữ đang đọc."
+  ],
+  [
+   "Cỡ chữ",
+   "Tính theo khung 1080p; app tự phóng to theo độ phân giải."
+  ],
+  [
+   "Vị trí",
+   "bottom = dưới, middle = giữa, top = trên."
+  ]
+ ],
+ "09_thu_muc": [
+  [
+   "Thư mục lưu",
+   "Video lưu vào <thư mục>\\<danh mục>\\ClipForge_<ngày giờ>_01.mp4…"
+  ]
+ ],
+ "09b_nhac_nen": [
+  [
+   "File nhạc nền",
+   "Nhạc tự lặp cho đủ độ dài video."
+  ],
+  [
+   "Âm lượng nhạc",
+   "So với giọng; nhạc tự vặn nhỏ khi có giọng đọc. Gợi ý 15–25%."
+  ]
+ ],
+ "09c_hang_doi": [
+  [
+   "Danh sách chờ",
+   "Mỗi dòng là 1 cấu hình (danh mục, số video, kiểu âm thanh)."
+  ],
+  [
+   "Thêm cấu hình",
+   "Chỉnh xong 1 danh mục thì bấm để xếp hàng."
+  ],
+  [
+   "Xóa mục chọn",
+   "Bỏ cấu hình đã xếp nhầm."
+  ],
+  [
+   "Chạy hàng đợi",
+   "Xuất lần lượt; mục lỗi được ghi lại, app chạy tiếp mục sau."
+  ]
+ ],
+ "10_chong_trung": [
+  [
+   "Lật ngang",
+   "Lật gương toàn bộ hình. Không nên bật nếu video có chữ (chữ sẽ bị ngược)."
+  ],
+  [
+   "Bật/tắt từng biến đổi",
+   "Tick để dùng; bỏ tick thì giữ nguyên."
+  ],
+  [
+   "Giá trị “Từ”",
+   "Mức thấp nhất của khoảng ngẫu nhiên."
+  ],
+  [
+   "Giá trị “Đến”",
+   "Mức cao nhất. Mỗi video lấy 1 giá trị ngẫu nhiên giữa Từ và Đến."
+  ]
+ ],
+ "10b_thu_tu_canh": [
+  [
+   "Xáo trộn thứ tự cảnh",
+   "Tắt thì giữ thứ tự thời gian như video nguồn."
+  ],
+  [
+   "Độ khác nhau tối thiểu",
+   "Các clip phải khác nhau ít nhất mức này (mặc định 60%)."
+  ],
+  [
+   "Không để 2 cảnh cùng nguồn liền nhau",
+   "Xen kẽ cảnh từ nhiều video nguồn khi đủ cảnh."
+  ]
+ ],
+ "15_clip_tuong_tu": [
+  [
+   "Video đã làm",
+   "Kéo thả hoặc bấm Chọn… một video ClipForge đã xuất."
+  ],
+  [
+   "Phân tích",
+   "App đọc lại cảnh, kịch bản, giọng, biến đổi của video đó."
+  ],
+  [
+   "Kết quả",
+   "Cho biết có phải video do app làm không và nhận ra bằng cách nào."
+  ],
+  [
+   "Độ giống hình",
+   "100% = giữ nguyên cảnh và thứ tự; thấp = thay nhiều cảnh mới."
+  ],
+  [
+   "Độ giống kịch bản",
+   "AI viết lại kịch bản giống bản gốc khoảng mức này (±10%)."
+  ],
+  [
+   "Số clip",
+   "Số clip tương tự cần làm thêm (1–20)."
+  ],
+  [
+   "Làm clip tương tự",
+   "Bắt đầu xuất. Video lưu vào thư mục của danh mục."
+  ]
+ ],
+ "11_elevenlabs": [
+  [
+   "API key ElevenLabs",
+   "Dán key lấy tại elevenlabs.io/app/settings/api-keys."
+  ],
+  [
+   "Hiện / ẩn key",
+   "Bấm để xem lại key vừa dán."
+  ],
+  [
+   "Kiểm tra key & tải giọng",
+   "Kiểm tra key và tải danh sách giọng của tài khoản."
+  ],
+  [
+   "Chọn giọng",
+   "Chọn theo tên; Voice ID tự điền."
+  ],
+  [
+   "Voice ID",
+   "Mã giọng đang dùng (có thể dán tay)."
+  ],
+  [
+   "Model",
+   "eleven_v3: giàu cảm xúc. eleven_flash_v2_5: nhanh, tốn nửa credit."
+  ],
+  [
+   "Kết quả kiểm tra",
+   "Dấu tích xanh = dùng được; dấu X đỏ kèm lý do nếu lỗi."
+  ]
+ ],
+ "11b_giong_doc": [
+  [
+   "Tốc độ đọc",
+   "0.70 → 2.00 (1.00 = bình thường). Trên 1.6 tiếng Việt khó nghe."
+  ],
+  [
+   "Mức chèn từ đệm",
+   "Tắt / Ít (≈ 4 câu 1 từ) / Vừa (≈ 2 câu 1 từ) / Nhiều (mỗi câu)."
+  ],
+  [
+   "Danh sách từ đệm",
+   "Mỗi dòng 1 từ/cụm. AI chỉ được chèn từ trong danh sách này."
+  ],
+  [
+   "Duyệt trước khi đọc",
+   "Mặc định tắt. Tick nếu muốn xem / sửa lời trước khi tốn credit đọc."
+  ]
+ ],
+ "12_llm": [
+  [
+   "Nhà cung cấp",
+   "gemini = Google Gemini; openai = OpenAI hoặc dịch vụ tương thích."
+  ],
+  [
+   "API key LLM",
+   "Key Gemini lấy tại aistudio.google.com/apikey."
+  ],
+  [
+   "Model",
+   "Gợi ý: gemini-3.6-flash. Có thể gõ tay tên model khác."
+  ],
+  [
+   "Tải danh sách model",
+   "Lấy đúng các model key của bạn được dùng — tránh lỗi 404."
+  ],
+  [
+   "Model dự phòng",
+   "Model chính quá tải (503) dù đã thử lại ~1 phút thì app tự chuyển sang model này."
+  ],
+  [
+   "Base URL",
+   "Chỉ dùng khi chọn openai (dịch vụ tương thích OpenAI)."
+  ],
+  [
+   "Độ giống tối đa",
+   "Bản biến tấu giống bản khác hơn mức này sẽ bị AI viết lại."
+  ],
+  [
+   "Kiểm tra kết nối",
+   "Gửi thử 1 câu để chắc key + model chạy được."
+  ],
+  [
+   "Kết quả",
+   "Dấu tích xanh, hoặc dấu X đỏ kèm lý do (404, 503, 429…)."
+  ]
+ ],
+ "13_he_thong": [
+  [
+   "Bộ mã hóa",
+   "auto (khuyên dùng): có GPU NVIDIA thì dùng GPU, không thì CPU."
+  ],
+  [
+   "Kiểm tra GPU",
+   "Kiểm tra máy có encode được bằng GPU NVIDIA không."
+  ],
+  [
+   "Model phụ đề",
+   "Để trống = dùng model có sẵn trong app."
+  ],
+  [
+   "Lưu cài đặt",
+   "Bấm sau khi nhập key/chọn giọng. Lần sau mở app vẫn còn."
+  ]
+ ],
+ "14_dang_chay": [
+  [
+   "Đang xử lý",
+   "Nút bị khóa trong lúc chạy để tránh bấm 2 lần."
+  ],
+  [
+   "Hủy",
+   "Dừng sau bước hiện tại."
+  ],
+  [
+   "Tiến trình",
+   "Phân tích cảnh → âm thanh → render từng video."
+  ],
+  [
+   "Bước hiện tại",
+   "Cho biết đang làm gì (vd render video 2/3)."
+  ],
+  [
+   "Nhật ký chi tiết",
+   "Dòng đỏ = lỗi, vàng = cảnh báo. Gửi nội dung này khi cần hỗ trợ."
+  ]
+ ]
+}

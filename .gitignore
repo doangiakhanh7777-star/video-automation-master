@@ -1,0 +1,14 @@
+# Môi trường / build
+.venv/
+build/
+dist/
+build.log
+.pytest_cache/
+__pycache__/
+*.pyc
+# Nhị phân lớn tải riêng (xem README: FFmpeg 7.1.1 + model whisper-small)
+vendor/
+# Dữ liệu người dùng / key không bao giờ commit
+settings.json
+cache.db
+*.env
